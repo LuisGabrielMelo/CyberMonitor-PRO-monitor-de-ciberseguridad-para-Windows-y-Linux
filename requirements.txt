@@ -1,0 +1,7 @@
+# Python 3.12 o superior
+PySide6>=6.7
+psutil>=6.0
+pyqtgraph>=0.13
+scapy>=2.5
+# Solo para ejecutar las pruebas:
+# pytest
